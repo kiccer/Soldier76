@@ -1,4 +1,5 @@
-<!-- # Soldier76 ![76_logo](./static/img/76_logo.png) -->
+<!-- # Soldier76 ![76_logo](./static/img/76_logoxxnsv
+whdsg.png) -->
 
 <!-- PUBG - G502鼠标宏自动压枪脚本使用说明 -->
 
